@@ -1,0 +1,4 @@
+model,val_accuracy,test_accuracy,train_time_s
+MLP,0.8864,0.8787,18.0
+CNN,0.8946,0.8918,45.4
+Attention,0.8268,0.8336,101.6

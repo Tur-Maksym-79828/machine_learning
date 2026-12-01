@@ -1,0 +1,4 @@
+model,parameters,hand_flops,thop_flops,thop_flops_no_fastpath,latency_b1_ms,latency_b128_ms
+MLP,235146,469504,469504,469504,0.1783,0.786
+CNN,20490,2063488,2063488,2063488,0.3185,8.507
+Attention,70794,2329856,101632,1182976,1.1979,7.367

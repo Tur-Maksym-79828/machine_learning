@@ -1,0 +1,4 @@
+layer,hand_flops,thop_flops,thop_flops_no_fastpath
+"Linear(784, 256)",401408,401408,401408
+"Conv2d(1, 16, 3) on 28x28",225792,225792,225792
+Encoder layer (16 x 64),1114112,0,540672

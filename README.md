@@ -29,3 +29,14 @@ Run from the repository root:
     python lab02/src/timing.py
 
 Report: [lab02/report.md](lab02/report.md).
+
+## Lab 3
+
+Run from the repository root (Fashion-MNIST is downloaded to data/ if missing):
+
+    python lab03/src/print_versions.py
+    python lab03/src/train.py
+    python lab03/src/costs.py
+    python lab03/src/plots.py
+
+Report: [lab03/report.md](lab03/report.md).

@@ -1,0 +1,6 @@
+part,hand_flops
+QKV projections,393216
+attention scores (Q K^T),32768
+weighted sum (A V),32768
+output projection,131072
+"feed-forward, 2 linear",524288
