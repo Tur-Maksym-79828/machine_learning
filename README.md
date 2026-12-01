@@ -18,3 +18,14 @@ Run from the repository root:
     python lab01/src/budget_fit.py
 
 Report: [lab01/report.md](lab01/report.md).
+
+## Lab 2
+
+Run from the repository root:
+
+    python lab02/src/print_versions.py
+    python lab02/src/checks.py
+    python lab02/src/train.py
+    python lab02/src/timing.py
+
+Report: [lab02/report.md](lab02/report.md).
