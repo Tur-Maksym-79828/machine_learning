@@ -1,0 +1,3 @@
+model,train_time_ms_median,inference_ms_median,model_size_bytes,model_size_kb,train_start_rss_mb,train_peak_rss_mb,inference_start_rss_mb,inference_peak_rss_mb
+logreg,297.512,0.0334,1055,1.03,142.5,143.2,142.4,142.5
+random_forest,117.524,1.5995,290889,284.07,142.5,143.1,142.3,143.6
