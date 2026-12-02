@@ -40,3 +40,13 @@ Run from the repository root (Fashion-MNIST is downloaded to data/ if missing):
     python lab03/src/plots.py
 
 Report: [lab03/report.md](lab03/report.md).
+
+## Lab 4
+
+One command (downloads UCI Adult to data/openml if missing, writes data/processed/):
+
+    python lab04/src/pipeline.py
+
+Tests: `python -m pytest lab04/src`
+
+Report: [lab04/report.md](lab04/report.md), data card: [lab04/data_card.md](lab04/data_card.md).

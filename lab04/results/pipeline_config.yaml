@@ -1,0 +1,57 @@
+seed: 42
+source: fetch_openml(name='adult', version=2)
+rows: 48842
+columns: 15
+split:
+  test_size: 0.3
+  stratified: true
+  train_rows_before_dedup: 34189
+  train_duplicates_dropped: 24
+  train_rows: 34165
+  test_rows: 14653
+imputation:
+  numeric: median
+  categorical: most_frequent
+clipping:
+  lower_quantile: 0.01
+  upper_quantile: 0.99
+  bounds:
+    age:
+    - 17
+    - 74
+    fnlwgt:
+    - 27037
+    - 509629
+    education-num:
+    - 3
+    - 16
+    capital-gain:
+    - 0
+    - 15024
+    capital-loss:
+    - 0
+    - 1980
+    hours-per-week:
+    - 8
+    - 80
+derived_features:
+- capital_net
+- hours_per_age
+model: LogisticRegression(max_iter=1000, random_state=42)
+processed_sha256:
+  train_sha256: 35588a094572eb4dbe7525d981f2dcae7d2d3a37684fb162cd5e695b3f13a5b7
+  test_sha256: 9b28df8037ff24ff8e4a30a2b11b7039b3d79aca9bf632f76912ee11dcc9fc29
+  combined_sha256: c5ff5150dc2e06fa6c5e5e0a27fa548cf8be74f77c1d16008165eb5a8027ed99
+audit:
+  sample_rows: 50
+  sample_impossible_rows: 0
+  all_rows_impossible: 4
+  duplicate_feature_groups: 54
+  conflicting_groups: 5
+  rows_in_conflicting_groups: 10
+  test_rows_with_features_in_train: 27
+versions:
+  python: 3.11.8
+  numpy: 1.26.4
+  pandas: 2.2.2
+  scikit-learn: 1.5.0

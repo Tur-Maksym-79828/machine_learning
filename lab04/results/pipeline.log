@@ -1,0 +1,18 @@
+ingestion: rows=48842 columns=15
+validation: 48 checks, 3 with violations (missing values reported separately)
+
+      check             column                 rule  violations    of
+    missing          workclass           NaN or '?'        2799 48842
+    missing         occupation           NaN or '?'        2809 48842
+    missing     native-country           NaN or '?'         857 48842
+consistency relationship / sex   Husband not Female           1 48842
+consistency relationship / sex        Wife not Male           3 48842
+  duplicate        all columns exact duplicate rows          52 48842
+split: train=34189 test=14653
+duplicates dropped from train: 24 (train=34165, test=14653 kept as is)
+
+derived_features  n_inputs  accuracy  f1_positive_class
+         without       105    0.8540             0.6601
+            with       107    0.8578             0.6696
+sha256: {'train_sha256': '35588a094572eb4dbe7525d981f2dcae7d2d3a37684fb162cd5e695b3f13a5b7', 'test_sha256': '9b28df8037ff24ff8e4a30a2b11b7039b3d79aca9bf632f76912ee11dcc9fc29', 'combined_sha256': 'c5ff5150dc2e06fa6c5e5e0a27fa548cf8be74f77c1d16008165eb5a8027ed99'}
+audit: {'sample_rows': 50, 'sample_impossible_rows': 0, 'all_rows_impossible': 4, 'duplicate_feature_groups': 54, 'conflicting_groups': 5, 'rows_in_conflicting_groups': 10, 'test_rows_with_features_in_train': 27}

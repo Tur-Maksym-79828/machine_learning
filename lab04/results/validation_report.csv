@@ -1,0 +1,49 @@
+check,column,rule,violations,of
+type,age,int,0,48842
+type,fnlwgt,int,0,48842
+type,education-num,int,0,48842
+type,capital-gain,int,0,48842
+type,capital-loss,int,0,48842
+type,hours-per-week,int,0,48842
+type,workclass,category,0,48842
+type,education,category,0,48842
+type,marital-status,category,0,48842
+type,occupation,category,0,48842
+type,relationship,category,0,48842
+type,race,category,0,48842
+type,sex,category,0,48842
+type,native-country,category,0,48842
+type,income,category,0,48842
+range,age,17..90,0,48842
+range,hours-per-week,1..99,0,48842
+range,capital-gain,0..99999,0,48842
+range,capital-loss,0..4356,0,48842
+range,fnlwgt,> 0,0,48842
+category,workclass,in data dictionary or '?',0,48842
+category,education,in data dictionary or '?',0,48842
+category,marital-status,in data dictionary or '?',0,48842
+category,occupation,in data dictionary or '?',0,48842
+category,relationship,in data dictionary or '?',0,48842
+category,race,in data dictionary or '?',0,48842
+category,sex,in data dictionary or '?',0,48842
+category,native-country,in data dictionary or '?',0,48842
+category,income,in data dictionary or '?',0,48842
+missing,workclass,NaN or '?',2799,48842
+missing,education,NaN or '?',0,48842
+missing,marital-status,NaN or '?',0,48842
+missing,occupation,NaN or '?',2809,48842
+missing,relationship,NaN or '?',0,48842
+missing,race,NaN or '?',0,48842
+missing,sex,NaN or '?',0,48842
+missing,native-country,NaN or '?',857,48842
+missing,age,NaN or '?',0,48842
+missing,fnlwgt,NaN or '?',0,48842
+missing,education-num,NaN or '?',0,48842
+missing,capital-gain,NaN or '?',0,48842
+missing,capital-loss,NaN or '?',0,48842
+missing,hours-per-week,NaN or '?',0,48842
+missing,income,NaN or '?',0,48842
+consistency,education / education-num,dictionary pairs,0,48842
+consistency,relationship / sex,Husband not Female,1,48842
+consistency,relationship / sex,Wife not Male,3,48842
+duplicate,all columns,exact duplicate rows,52,48842
