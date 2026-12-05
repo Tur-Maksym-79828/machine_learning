@@ -50,3 +50,16 @@ One command (downloads UCI Adult to data/openml if missing, writes data/processe
 Tests: `python -m pytest lab04/src`
 
 Report: [lab04/report.md](lab04/report.md), data card: [lab04/data_card.md](lab04/data_card.md).
+
+## Lab 5
+
+Run from the repository root (`moons.py` takes about 12 minutes):
+
+    python lab05/src/print_versions.py
+    python lab05/src/verify.py
+    python lab05/src/moons.py
+    python lab05/src/execution.py
+
+Tests: `python -m pytest lab05/src`
+
+Report: [lab05/report.md](lab05/report.md).

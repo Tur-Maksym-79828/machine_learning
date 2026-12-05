@@ -1,0 +1,32 @@
+== eager: autograd graph ==
+SigmoidBackward0
+  AddmmBackward0
+    AccumulateGrad
+    ReluBackward0
+      AddmmBackward0
+        AccumulateGrad
+        TBackward0
+          AccumulateGrad
+    TBackward0
+      AccumulateGrad
+
+== torch.jit.trace: graph ==
+graph(%self.1 : __torch__.torch.nn.modules.container.Sequential,
+      %input.1 : Float(4, 2, strides=[2, 1], requires_grad=0, device=cpu)):
+  %_3 : __torch__.torch.nn.modules.activation.Sigmoid = prim::GetAttr[name="3"](%self.1)
+  %_2 : __torch__.torch.nn.modules.linear.___torch_mangle_0.Linear = prim::GetAttr[name="2"](%self.1)
+  %_1 : __torch__.torch.nn.modules.activation.ReLU = prim::GetAttr[name="1"](%self.1)
+  %_0 : __torch__.torch.nn.modules.linear.Linear = prim::GetAttr[name="0"](%self.1)
+  %bias.1 : Tensor = prim::GetAttr[name="bias"](%_0)
+  %weight.1 : Tensor = prim::GetAttr[name="weight"](%_0)
+  %input.3 : Float(4, 8, strides=[8, 1], requires_grad=1, device=cpu) = aten::linear(%input.1, %weight.1, %bias.1), scope: __module.0 # C:\Projects\machine_learning\.venv\Lib\site-packages\torch\nn\modules\linear.py:116:0
+  %input.5 : Float(4, 8, strides=[8, 1], requires_grad=1, device=cpu) = aten::relu(%input.3), scope: __module.1 # C:\Projects\machine_learning\.venv\Lib\site-packages\torch\nn\functional.py:1500:0
+  %bias : Tensor = prim::GetAttr[name="bias"](%_2)
+  %weight : Tensor = prim::GetAttr[name="weight"](%_2)
+  %input : Float(4, 1, strides=[1, 1], requires_grad=1, device=cpu) = aten::linear(%input.5, %weight, %bias), scope: __module.2 # C:\Projects\machine_learning\.venv\Lib\site-packages\torch\nn\modules\linear.py:116:0
+  %17 : Float(4, 1, strides=[1, 1], requires_grad=1, device=cpu) = aten::sigmoid(%input), scope: __module.3 # C:\Projects\machine_learning\.venv\Lib\site-packages\torch\nn\modules\activation.py:292:0
+  return (%17)
+
+
+== torch.compile ==
+unsupported here: torch.compile raised no error, but no graph ever reached the backend (code runs eagerly)

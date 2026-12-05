@@ -1,0 +1,6 @@
+,value
+output_engine,17.273470777038465
+output_pytorch,17.273470777038465
+max_abs_diff_engine_pytorch,0.0
+max_abs_diff_engine_numerical,2.2666819532446425e-09
+max_abs_diff_pytorch_numerical,2.2666819532446425e-09

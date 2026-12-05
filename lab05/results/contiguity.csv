@@ -1,0 +1,15 @@
+view,operation,contiguous_ms,non_contiguous_ms,slowdown,slowdown_min,slowdown_max
+transpose,sum,1.9963,1.9858,1.0,0.91,1.1
+transpose,add 1,2.2895,2.3186,0.99,0.85,1.1
+transpose,relu,2.3214,2.4878,1.08,0.87,1.18
+transpose,sum over rows (dim=1),2.0088,3.1258,1.56,1.26,2.06
+transpose,matmul,186.8824,183.7611,0.98,0.93,1.11
+transpose,flatten with reshape,0.0054,13.2975,2417.73,2318.29,2710.8
+transpose,cost of .contiguous(),,13.8553,,,
+every 2nd column,sum,2.0459,3.1347,1.57,1.24,1.76
+every 2nd column,add 1,2.2555,3.5221,1.63,1.44,1.7
+every 2nd column,relu,2.4001,3.4747,1.44,1.3,1.59
+every 2nd column,sum over rows (dim=1),2.0959,3.2052,1.51,1.38,1.7
+every 2nd column,matmul,200.8136,204.0381,1.02,0.99,1.08
+every 2nd column,flatten with reshape,0.0051,0.0067,1.31,1.26,1.39
+every 2nd column,cost of .contiguous(),,2.5082,,,

@@ -1,0 +1,6 @@
+tensor,shape,dtype,stride,contiguous
+base,"(2000, 2000)",torch.float32,"(2000, 1)",True
+transpose,"(2000, 2000)",torch.float32,"(1, 2000)",False
+transpose .contiguous(),"(2000, 2000)",torch.float32,"(2000, 1)",True
+every 2nd column,"(2000, 2000)",torch.float32,"(4000, 2)",False
+every 2nd column .contiguous(),"(2000, 2000)",torch.float32,"(2000, 1)",True
