@@ -1,0 +1,23 @@
+# Single configuration object for lab06/src/train.py.
+# Any key can be overridden: --set optimizer.name=sgd --set epochs=10
+run_name: baseline
+seed: 42
+model: cnn
+epochs: 5
+batch_size: 128          # micro-batch size when accumulation_steps > 1
+accumulation_steps: 1
+num_workers: 0
+optimizer:
+  name: adam             # adam | sgd
+  lr: 0.001
+  momentum: 0.9          # used by sgd only
+scheduler:
+  name: none             # none | step | cosine | plateau
+  step_size: 3           # step
+  gamma: 0.5             # step
+  factor: 0.5            # plateau
+  patience: 1            # plateau, monitors validation loss
+resume: false
+interrupt_after_epoch: null
+limit_train: null        # use only the first N training samples (smoke tests)
+mlflow_experiment: lab06

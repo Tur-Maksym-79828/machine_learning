@@ -63,3 +63,19 @@ Run from the repository root (`moons.py` takes about 12 minutes):
 Tests: `python -m pytest lab05/src`
 
 Report: [lab05/report.md](lab05/report.md).
+
+## Lab 6
+
+Run from the repository root. One training run, with optional overrides:
+
+    python lab06/src/train.py
+    python lab06/src/train.py --set optimizer.name=sgd --set optimizer.lr=0.01
+
+All studies (about 1 hour on a laptop CPU), then the accumulation check:
+
+    python lab06/src/studies.py
+    python lab06/src/accumulation_check.py
+
+MLflow runs are stored in data/mlflow: `mlflow ui --backend-store-uri data/mlflow`
+
+Report: [lab06/report.md](lab06/report.md), configuration: [lab06/config.yaml](lab06/config.yaml).
