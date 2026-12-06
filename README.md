@@ -79,3 +79,14 @@ All studies (about 1 hour on a laptop CPU), then the accumulation check:
 MLflow runs are stored in data/mlflow: `mlflow ui --backend-store-uri data/mlflow`
 
 Report: [lab06/report.md](lab06/report.md), configuration: [lab06/config.yaml](lab06/config.yaml).
+
+## Lab 7
+
+Run from the repository root, in this order (about 1.5 hours on a laptop CPU; saved models go to data/lab07_models):
+
+    python lab07/src/print_versions.py
+    python lab07/src/pruning.py
+    python lab07/src/distill.py
+    python lab07/src/measure.py
+
+Report: [lab07/report.md](lab07/report.md).
