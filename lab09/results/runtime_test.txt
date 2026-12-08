@@ -1,0 +1,3 @@
+PyTorch / ONNX Runtime ratio of median p50: 4.99
+ranges overlap: False
+Mann-Whitney U on 10 run p50 values per runtime: U=100.0, p=0.00018

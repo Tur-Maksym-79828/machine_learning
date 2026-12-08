@@ -1,0 +1,3 @@
+images: 10000
+largest output difference: 7.6e-06
+same predicted class: 100.00%

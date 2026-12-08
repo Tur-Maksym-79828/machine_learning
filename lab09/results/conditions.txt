@@ -1,0 +1,3 @@
+time: 2026-12-08 01:10
+plugged in: True
+processor load before start: 13.2%

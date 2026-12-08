@@ -100,3 +100,12 @@ Needs the models saved by Lab 7 in data/lab07_models. Run from the repository ro
     python lab08/src/variants.py
 
 Report: [lab08/report.md](lab08/report.md). Project baseline: [project/README.md](project/README.md).
+
+## Lab 9
+
+Plug in the laptop, close other applications, then run from the repository root (about 10 minutes; the argument is the ISO code of the country for the carbon estimate):
+
+    python lab09/src/run_all.py POL
+    python lab09/src/check_export.py
+
+Protocol: [lab09/protocol.md](lab09/protocol.md). Report: [lab09/report.md](lab09/report.md).
