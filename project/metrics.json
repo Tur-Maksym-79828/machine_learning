@@ -1,0 +1,37 @@
+{
+  "model": "Lab 3 CNN, float32",
+  "test_accuracy": 0.8959,
+  "val_accuracy": 0.8972,
+  "per_class_test_accuracy": {
+    "T-shirt/top": 0.887,
+    "Trouser": 0.983,
+    "Pullover": 0.854,
+    "Dress": 0.898,
+    "Coat": 0.806,
+    "Sandal": 0.974,
+    "Shirt": 0.663,
+    "Sneaker": 0.971,
+    "Bag": 0.983,
+    "Ankle boot": 0.94
+  },
+  "parameters": 20490,
+  "model_file_bytes": 84818,
+  "latency_ms_one_image_median": 0.326,
+  "training_seconds": 43.1,
+  "config": {
+    "seed": 42,
+    "validation_size": 5000,
+    "epochs": 5,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "latency_runs": 100,
+    "mlflow_experiment": "project"
+  },
+  "data_sha256": "44a91748ffda86c9f98ca0173c571796a47d07a5428abf158076544d8785b6d9",
+  "environment": {
+    "python": "3.11.8",
+    "torch": "2.3.1+cpu",
+    "processor_threads": 8,
+    "device": "cpu"
+  }
+}

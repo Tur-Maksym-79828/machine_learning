@@ -1,0 +1,16 @@
+check,part,violations
+image count,train,0
+image shape is 28x28,train,0
+pixel type is uint8,train,0
+label outside 0-9,train,0
+classes not balanced,train,0
+blank images,train,0
+duplicate images,train,0
+image count,test,0
+image shape is 28x28,test,0
+pixel type is uint8,test,0
+label outside 0-9,test,0
+classes not balanced,test,0
+blank images,test,0
+duplicate images,test,0
+test images also in the training set,test,0

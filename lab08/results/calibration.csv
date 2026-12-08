@@ -1,0 +1,5 @@
+calibration,test_accuracy
+500 random training images,0.9200000166893005
+500 images of one class (Trouser),0.9189000129699707
+random images at 25% brightness,0.8238000273704529
+uniform noise in the pixel range,0.9185000061988831

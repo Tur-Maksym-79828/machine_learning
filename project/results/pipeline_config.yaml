@@ -1,0 +1,11 @@
+dataset: Fashion-MNIST (torchvision.datasets.FashionMNIST)
+split_seed: 42
+rows:
+  train: 55000
+  val: 5000
+  test: 10000
+normalization_fitted_on: training images only
+normalization:
+  mean: 0.2855656890028739
+  std: 0.3527285855484607
+sha256: 44a91748ffda86c9f98ca0173c571796a47d07a5428abf158076544d8785b6d9

@@ -1,0 +1,4 @@
+quantized engine: fbgemm
+supported engines: ['none', 'onednn', 'x86', 'fbgemm']
+latency: 4 threads pinned to CPUs [0, 2, 4, 6]
+parameters: {'baseline': 962314, 'pruned': 390410, 'distilled': 105866}

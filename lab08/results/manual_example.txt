@@ -1,0 +1,6 @@
+tensor shape (256, 2304), max|W| 0.313037
+per-tensor int8 scale 0.00246486
+first 6 weights [0.02101, 0.05266, -0.0326, 0.00677, 0.03698, -0.14991]
+int8           [9, 21, -13, 3, 15, -61]
+reconstructed  [0.02218, 0.05176, -0.03204, 0.00739, 0.03697, -0.15036]
+per-channel max|W| ranges from 0.0259 to 0.3130

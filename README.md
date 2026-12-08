@@ -90,3 +90,13 @@ Run from the repository root, in this order (about 1.5 hours on a laptop CPU; sa
     python lab07/src/measure.py
 
 Report: [lab07/report.md](lab07/report.md).
+
+## Lab 8
+
+Needs the models saved by Lab 7 in data/lab07_models. Run from the repository root, with the machine otherwise idle (`variants.py` takes about 7 minutes):
+
+    python lab08/src/print_versions.py
+    python lab08/src/manual_quant.py
+    python lab08/src/variants.py
+
+Report: [lab08/report.md](lab08/report.md). Project baseline: [project/README.md](project/README.md).
