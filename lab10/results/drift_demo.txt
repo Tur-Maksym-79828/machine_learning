@@ -1,0 +1,5 @@
+shift: every pixel +0.2 (0-1 scale) from day 3
+accuracy on 1000 labelled images: 0.9020 without shift, 0.7730 with shift (drop 12.9%)
+retraining decision after day 3 (one alert day): {'retrain': False, 'reason': 'no trigger condition met'}
+retraining decision after day 5 (three alert days): {'retrain': True, 'reason': 'drift alert on 3 consecutive days'}
+retraining decision from the accuracy drop alone: {'retrain': True, 'reason': 'accuracy dropped by 12.9% (> 5%)'}

@@ -1,0 +1,4 @@
+time: 2026-12-17 03:09
+plugged in: True
+processor load before start: 7.4%
+server on CPUs [0, 2, 4], Locust on CPUs [6], 40 s per level, first 10 s dropped

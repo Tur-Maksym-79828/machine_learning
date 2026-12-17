@@ -1,0 +1,9 @@
+# Dependencies of the Lab 10 service and its tests (no PyTorch needed).
+# Versions are the ones pinned in the root requirements.txt, plus pydantic.
+fastapi==0.111.0
+pydantic==2.14.4
+httpx==0.27.0
+numpy==1.26.4
+scipy==1.13.1
+onnxruntime==1.18.0
+pytest==8.2.2

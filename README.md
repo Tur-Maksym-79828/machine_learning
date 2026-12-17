@@ -109,3 +109,23 @@ Plug in the laptop, close other applications, then run from the repository root 
     python lab09/src/check_export.py
 
 Protocol: [lab09/protocol.md](lab09/protocol.md). Report: [lab09/report.md](lab09/report.md).
+
+## Lab 10
+
+Tests (36, no PyTorch needed; the same command runs in GitHub Actions, see `.github/workflows/ci.yml`):
+
+    python -m pytest lab10/tests
+
+Run the service (`GET /health`, `POST /predict`, interactive docs at `/docs`):
+
+    uvicorn app:app --app-dir lab10/src
+
+Load test (plugged in, other applications closed, about 4 minutes), drift simulation, daily drift check of `lab10/logs/requests.jsonl`:
+
+    python lab10/src/loadtest.py
+    python lab10/src/drift_demo.py
+    python lab10/src/check_drift.py
+
+`python lab10/src/export_model.py` recreates the model artifact and the fixed test data from the project baseline (needs PyTorch).
+
+Report: [lab10/report.md](lab10/report.md).

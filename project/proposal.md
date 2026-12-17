@@ -8,7 +8,7 @@ Classify a 28×28 grayscale image of a clothing item into one of 10 categories, 
 
 ## Dataset
 
-Fashion-MNIST (the course default), loaded with `torchvision.datasets.FashionMNIST`: 60 000 training images, split into 55 000 for training and 5 000 for validation (seed 42), and 10 000 test images used only for the final results. 10 balanced classes. Source: Zalando Research, MIT licence. Known limits: centred product photos on a plain background, one retailer, very low resolution, so results do not carry over to photos taken in real conditions.
+Fashion-MNIST (the course default), loaded with `torchvision.datasets.FashionMNIST`: 60 000 training images, split into 55 000 for training and 5 000 for validation (seed 42), and 10 000 test images used only for the final results. 10 balanced classes. Availability: public and free to download (https://github.com/zalandoresearch/fashion-mnist), MIT licence, Zalando Research. Known limits: centred product photos on a plain background, one retailer, very low resolution, so results do not carry over to photos taken in real conditions.
 
 ## Success metrics
 
@@ -30,7 +30,7 @@ The latency and size limits are the required constraints. The CNN of Lab 3 (20 4
 
 ## Baseline
 
-The Lab 3 CNN: two convolution layers (16 and 32 channels) with ReLU and max pooling, and one linear layer. Test accuracy after 5 epochs in Lab 3: 0.8918. It is retrained with the Lab 6 YAML pipeline, and runs are tracked in MLflow.
+The Lab 3 CNN: two convolution layers (16 and 32 channels) with ReLU and max pooling, and one linear layer. Test accuracy after 5 epochs in Lab 3: 0.8918. It is retrained with a YAML-configured pipeline, and runs are tracked in MLflow.
 
 ## Planned optimization: quantization
 

@@ -1,0 +1,25 @@
+{
+  "model": "project baseline CNN (Lab 3 architecture), float32, ONNX opset 17",
+  "source": "project/models/baseline.pt",
+  "onnx_sha256": "5e58f215633fa71bda13304c58401d392d36081f8fa723afd175e52a37c0b2f2",
+  "input": "28x28 grayscale, float32, normalised with the training mean and standard deviation",
+  "output": "10 class probabilities",
+  "normalization": {
+    "mean": 0.2855656890028739,
+    "std": 0.3527285855484607
+  },
+  "classes": [
+    "T-shirt/top",
+    "Trouser",
+    "Pullover",
+    "Dress",
+    "Coat",
+    "Sandal",
+    "Shirt",
+    "Sneaker",
+    "Bag",
+    "Ankle boot"
+  ],
+  "lab8_test_accuracy": 0.8959,
+  "min_accuracy": 0.8759
+}

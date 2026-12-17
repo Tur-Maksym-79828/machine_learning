@@ -1,0 +1,27 @@
+name: tests
+
+on:
+  push:
+  workflow_dispatch:
+    inputs:
+      min_accuracy:
+        description: "Override the accuracy threshold (a high value makes the run fail on purpose)"
+        required: false
+        default: ""
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: lab10/requirements-ci.txt
+      - name: Install dependencies
+        run: pip install -r lab10/requirements-ci.txt
+      - name: Run tests
+        env:
+          MIN_ACCURACY: ${{ github.event.inputs.min_accuracy }}
+        run: python -m pytest lab10/tests -v
