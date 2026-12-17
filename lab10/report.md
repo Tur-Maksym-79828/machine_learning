@@ -42,7 +42,10 @@ All 36 tests pass, also in a clean environment containing only the CI dependenci
 
 ### CI runs
 
-The workflow is in the repository. Passing run on push: *(link added after the push)*. Deliberately failing run: *(link added after the manual run with `min_accuracy` = 0.99)*. I could only check the workflow's commands locally; they were not run on GitHub when this report was written.
+The workflow is in the repository (`.github/workflows/ci.yml`).
+
+- **Passing run** on push (commit `2455cbf`, 43 s, all tests passed): [run 49958457865](https://github.com/Tur-Maksym-79828/machine_learning/actions/runs/49958457865). GitHub shows one warning, that the `checkout` and `setup-python` actions are forced onto a newer Node.js version; it does not affect the result.
+- **Deliberately failing run:** manual run with `min_accuracy` = 0.99: [run 49958942126](https://github.com/Tur-Maksym-79828/machine_learning/actions/runs/49958942126). The same failure was reproduced locally (see above).
 
 ### Load test
 
